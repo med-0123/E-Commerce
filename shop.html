@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Techora | Shop</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         Announcement Bar
+    ========================= -->
+    <div class="announcement">
+        <p>Free shipping on orders over <strong>$100</strong> · Order in minutes via WhatsApp</p>
+    </div>
+
+    <!-- =========================
+         Navbar
+    ========================= -->
+    <header class="nav">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">T</span>
+                <span>Techora</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="shop.html?category=Watches">Watches</a></li>
+                <li><a href="shop.html?category=Audio">Audio</a></li>
+                <li><a href="#">Checkout</a></li>
+            </ul>
+
+            <!-- Icons -->
+            <div class="nav-icons">
+                <a href="shop.html" aria-label="Search">
+                    <span class="material-symbols-rounded">search</span>
+                </a>
+
+                <a href="#" aria-label="Shopping bag">
+                    <span class="material-symbols-rounded">shopping_bag</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                <span class="material-symbols-rounded">menu</span>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- =========================
+         Shop
+    ========================= -->
+    <main class="shop">
+
+        <div class="shop-hero">
+            <h1>Shop</h1>
+        </div>
+
+        <div class="shop-panel">
+
+            <div class="shop-toolbar">
+                <h2>Give all you need</h2>
+                <label class="search-box">
+                    <span class="material-symbols-rounded">search</span>
+                    <input id="product-search" type="search" placeholder="Search products..."
+                        aria-label="Search products">
+                </label>
+            </div>
+
+            <div class="shop-layout">
+
+                <aside class="filters">
+
+                    <div class="filter-group">
+                        <h3>Category</h3>
+                        <ul class="category-list">
+                            <li><button class="category-btn selected" data-category="all">All products <span>50</span></button></li>
+                            <li><button class="category-btn" data-category="Watches">Watches <span>10</span></button></li>
+                            <li><button class="category-btn" data-category="Audio">Audio <span>10</span></button></li>
+                            <li><button class="category-btn" data-category="Phones">Phones <span>10</span></button></li>
+                            <li><button class="category-btn" data-category="Cameras">Cameras <span>10</span></button></li>
+                            <li><button class="category-btn" data-category="Accessories">Accessories <span>10</span></button></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-group price-filter">
+                        <h3>Max price</h3>
+                        <div class="price-values"><span>$0</span><strong id="max-price-label">$900</strong></div>
+                        <input id="price-range" type="range" min="0" max="900" value="900" step="10"
+                            aria-label="Maximum price">
+                    </div>
+
+                </aside>
+
+                <div class="products-area">
+
+                    <div class="products-heading">
+                        <p id="products-count">Showing 50 products</p>
+                        <select id="sort-select" aria-label="Sort products">
+                            <option value="featured">Sort: Featured</option>
+                            <option value="price-asc">Price: Low to high</option>
+                            <option value="price-desc">Price: High to low</option>
+                            <option value="rating">Top rated</option>
+                        </select>
+                    </div>
+
+                    <div class="products-grid" id="products-grid"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- =========================
+         Footer
+    ========================= -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <a class="nav-logo" href="index.html">
+                    <span class="logo-icon">T</span>
+                    <span>Techora</span>
+                </a>
+                <p>Smart gadgets for everyday life. A demo store built with plain HTML, CSS and a little JavaScript.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <a href="shop.html?category=Watches">Watches</a>
+                <a href="shop.html?category=Audio">Audio</a>
+                <a href="shop.html?category=Phones">Phones</a>
+                <a href="shop.html?category=Accessories">Accessories</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Pages</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">All products</a>
+                <a href="#">Checkout</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Techora. Student project, not a real store.</p>
+            <p>Photos from Unsplash</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+
+</html>
